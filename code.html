@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#334f2b",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "inverse-on-surface": "#f0f1ec",
+                    "on-secondary": "#ffffff",
+                    "outline": "#73796f",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f3f4ef",
+                    "primary-fixed-dim": "#afd0a1",
+                    "on-surface-variant": "#434840",
+                    "background": "#f8faf5",
+                    "on-primary-fixed": "#062104",
+                    "on-primary-container": "#c2e4b4",
+                    "tertiary": "#494843",
+                    "inverse-surface": "#2e312e",
+                    "inverse-primary": "#afd0a1",
+                    "secondary": "#895200",
+                    "surface-dim": "#d9dbd6",
+                    "surface-container-high": "#e7e9e4",
+                    "on-tertiary-fixed": "#1c1c18",
+                    "on-secondary-fixed": "#2c1700",
+                    "primary-fixed": "#caecbc",
+                    "secondary-container": "#feb158",
+                    "tertiary-fixed": "#e5e2db",
+                    "surface-tint": "#496640",
+                    "surface": "#f8faf5",
+                    "outline-variant": "#c3c8bd",
+                    "primary-container": "#4a6741",
+                    "on-tertiary-container": "#dddad4",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "on-surface": "#191c1a",
+                    "on-background": "#191c1a",
+                    "surface-variant": "#e1e3de",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f8faf5",
+                    "secondary-fixed": "#ffdcbc",
+                    "tertiary-container": "#61605b",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#324e2a",
+                    "on-tertiary-fixed-variant": "#474742",
+                    "surface-container-highest": "#e1e3de",
+                    "on-secondary-container": "#734400",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#edeeea",
+                    "secondary-fixed-dim": "#ffb86a",
+                    "on-secondary-fixed-variant": "#683d00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "16px",
+                    "unit": "8px",
+                    "stack-lg": "32px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "gutter": "24px",
+                    "section-gap": "80px",
+                    "stack-sm": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "h3": ["Noto Serif"],
+                    "h2": ["Noto Serif"],
+                    "h1": ["Noto Serif"],
+                    "body-lg": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h3": ["28px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "h2": ["36px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { background-color: #f8faf5; color: #191c1a; }
+        .glass-card { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md border-b border-stone-200/50 dark:border-stone-800/50 shadow-[0_4px_20px_rgba(74,103,65,0.08)] transition-all duration-300 ease-in-out">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+<span class="text-2xl font-serif font-bold text-[#4A6741] dark:text-[#88A87D]">Artisan Tea Co.</span>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="text-[#4A6741] dark:text-[#88A87D] font-semibold border-b-2 border-[#4A6741] font-serif tracking-tight px-2 py-1" href="#hero">Beranda</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#4A6741] font-serif tracking-tight px-2 py-1 transition-colors duration-300" href="#menu">Menu</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#4A6741] font-serif tracking-tight px-2 py-1 transition-colors duration-300" href="#lokasi">Lokasi</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#4A6741] font-serif tracking-tight px-2 py-1 transition-colors duration-300" href="#pesan">Pesan</a>
+</div>
+<a class="bg-primary-container text-on-primary px-6 py-2.5 rounded-full font-label-sm hover:opacity-90 transition-all duration-300 shadow-lg shadow-primary/20" href="#pesan">
+                Pesan Sekarang
+            </a>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-background" id="hero">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="A serene cinematic shot of a steaming ceramic cup of green tea placed on a rustic wooden table. The scene is bathed in soft, early morning sunlight filtering through a nearby window, casting long, gentle shadows. The aesthetic is clean and minimalist, featuring a soft color palette of sage green, cream, and natural wood tones. The mood is incredibly tranquil and rejuvenating, reflecting a high-end wellness brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRiDssKJGEZfhbn7XoVPkD6RbmE7PQjQgXhbPgM2GTyReWLj6zNnFPQUux0Pasy7r2nD12MpqSlqQyHik0k2dANC1VhZzYol7wU0mAmCR_Mma-UDx3ruFy1oUax7i00CmIuo7GPh_erzv72chUAyZzbcc3g057phbOUMtQiwkuKSnZ8aIepBAgEUuoBO07bqSU70afCCnOMpTUb0Rc7ZICugMLfs2UZwdJdLQVu1oiewRBC7qVigtCG-_SrbilIQrKQ3l3udj2qkE"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-margin-desktop w-full grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div class="space-y-stack-lg">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm uppercase tracking-widest">Ritual Ketenangan</span>
+<h1 class="font-h1 text-h1 text-on-background leading-tight">Selamat Datang di Artisan Tea Co.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">Temukan keajaiban dalam setiap seduhan. Kami menghadirkan teh pilihan terbaik dengan proses artisan untuk memberikan kesegaran murni bagi jiwa Anda.</p>
+<div class="flex flex-wrap gap-stack-md pt-4">
+<a class="bg-primary-container text-on-primary px-8 py-4 rounded-xl font-label-sm shadow-xl shadow-primary/10 hover:translate-y-[-2px] transition-all" href="#menu">Lihat Menu Kami</a>
+<a class="bg-transparent border-2 border-primary-container text-primary-container px-8 py-4 rounded-xl font-label-sm hover:bg-primary-container hover:text-white transition-all" href="#lokasi">Lihat Lokasi</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section (Menu Kami) -->
+<section class="py-section-gap px-margin-desktop max-w-7xl mx-auto" id="menu">
+<div class="text-center mb-stack-lg space-y-stack-sm">
+<h2 class="font-h2 text-h2 text-primary">Menu Kami</h2>
+<div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Koleksi kurasi teh kami, dari yang klasik hingga paduan modern yang menyegarkan.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter mt-stack-lg">
+<!-- Item 1 -->
+<div class="group bg-surface-container-lowest p-4 rounded-2xl shadow-[0_4px_20px_rgba(74,103,65,0.08)] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-primary-container/20">
+<div class="relative overflow-hidden rounded-xl aspect-square mb-4">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A premium close-up of a glass filled with chilled Jasmine Tea, garnished with fresh jasmine flowers floating on top. The lighting is bright and airy, highlighting the golden clarity of the tea. The composition is clean and modern, following an organic steep design system with soft-focus backgrounds of green leaves. The overall mood is refreshing and elegantly simple." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHDpGryru08nH6fIdeNDYTl4fmo_OHiPGVuGRh-wB8KhsbUGjgM2S3-fmuTv2qXb3lR4_yEy5yyba6o3jIQmEm5bchykmUDRHrOqJ1r8vQKQYOISywNg9GimN9yf6Pqc_B1CQ1DYGGBoRQThPs-3Kqyt3pi4rmPyVnHY5_2c43kTANrE-thRFqwo6_uE343MDhpFIWbM-8YEtAlTP5QTAahSMJuzU4yY3G33pEC-zRocwYzOLkYhZTSm8Uh_8hYK_3V2-UMYsF1FE"/>
+<span class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Populer</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl text-on-surface">Jasmine Tea</h3>
+<p class="font-label-sm text-primary font-bold">Rp 18.000</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Keharuman melati alami dalam teh hijau pilihan yang menenangkan.</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group bg-surface-container-lowest p-4 rounded-2xl shadow-[0_4px_20px_rgba(74,103,65,0.08)] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-primary-container/20">
+<div class="relative overflow-hidden rounded-xl aspect-square mb-4">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A vibrant, creamy Thai Tea in a minimalist tall glass with ice cubes, showing a beautiful orange gradient mixing with white condensed milk. Set against a clean, off-white background with subtle tropical leaf shadows. The lighting is high-key and fresh, emphasizing a tactile modernism style. The atmosphere is indulgent and refreshing, capturing the premium artisan quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU0dtwffy8b9FyF-iVobPld5hfla6mupW4rmmXjggl1ZwByEJNoZesK1ol4RqVgt8qMkS3H6XdjJw2bvHM6Yd4cqEbQHqU5DffvUS7Mq0va7yhrMM5E_84EMNyVEpt5giN3dtN7W4E3NaY3bAgcDZTTBynDkmnTGz97hdFg5w63k24uJkr15jmhejMs6EhhgbjeeALHl59jfQlx7G9PxWmXCK6SW-9R7JaiR3KeVCTgxtDETNC0Bv8qCFqRuc8Cyh66HmXpgJVyi8"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl text-on-surface">Thai Tea</h3>
+<p class="font-label-sm text-primary font-bold">Rp 22.000</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Racikan rempah eksotis dengan susu kental manis yang creamy.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group bg-surface-container-lowest p-4 rounded-2xl shadow-[0_4px_20px_rgba(74,103,65,0.08)] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-primary-container/20">
+<div class="relative overflow-hidden rounded-xl aspect-square mb-4">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A minimalist overhead shot of high-quality Japanese Matcha Green Tea in a white ceramic bowl, featuring a rich frothy surface. Surround the bowl with bamboo tea whisks and organic wooden elements. The lighting is soft and diffused, creating a serene, wellness-focused aesthetic. The color palette is dominated by vibrant moss green and warm earthy neutrals, consistent with an artisanal brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv_ZXIeQoLptCU6ALJ_vbfP-rC80ldFwQZq0umrbAeIdGgz2tTBqlj4RFHT-aD283tKUTnOHZ_h7F8lu09fQWSjFmDX0LrKP1yridD_bin-2XD1Y8O3rx_0saCkjLbWIdDXHZeXB29KiREC0ftO_kUcMGUNZZZ0vQwDFcPwiMwbtxhVdSquRd15iFcBpoj4vjBlXj1-khrcgyGdYdjoo2FSGP3YjlUHSSab0sLOXLfgXrywvWSRU3QtSKkbfxxK5LKkisMZL8zr0s"/>
+<span class="absolute top-3 right-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Populer</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl text-on-surface">Green Tea</h3>
+<p class="font-label-sm text-primary font-bold">Rp 20.000</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Teh hijau murni kaya antioksidan untuk energi yang bersih.</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group bg-surface-container-lowest p-4 rounded-2xl shadow-[0_4px_20px_rgba(74,103,65,0.08)] hover:shadow-xl transition-all duration-500 border border-transparent hover:border-primary-container/20">
+<div class="relative overflow-hidden rounded-xl aspect-square mb-4">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A refreshing glass of Iced Lemon Tea with fresh lemon slices and mint leaves, glistening with condensation. The setting is a bright, sun-drenched terrace with a clean, modern aesthetic. The lighting is vivid and clear, emphasizing the citrus textures and the cooling nature of the drink. The design style is minimal and airy, using soft shadows to create depth and a premium feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBywVMr_VmxRuIVbzhm54bINF4MEwNP_d60WIIjsMv6jdBTt8ql6dXj7nKsYveOGa2r49b6r8bBl_VxvAVq9TXGq672kmKFMLueI9RWynOD70_1Y4VKcjQDm8PlvIl9k6PHRBZbqCiphUlNwFWtDmyk5z08tMG02sV1qYEWTgXMQ9AKzXlGLCLp0dy4wAK89Foiie8_GdPh5POOMUW1xBbU3i2kX6Szm8snWc0Bgyz-7voDLfMSQ9ABRXBoOYMzRljCyeqtOkewI8"/>
+</div>
+<div class="space-y-1">
+<h3 class="font-h3 text-xl text-on-surface">Lemon Tea</h3>
+<p class="font-label-sm text-primary font-bold">Rp 18.000</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Kesegaran lemon asli dipadukan dengan teh hitam yang kuat.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Lokasi Section (Lokasi Kami) -->
+<section class="bg-surface-container-low py-section-gap" id="lokasi">
+<div class="max-w-7xl mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="space-y-stack-md order-2 lg:order-1">
+<h2 class="font-h2 text-h2 text-primary">Lokasi Kami</h2>
+<p class="font-body-md text-on-surface-variant">Temukan kedai kami di pusat kota yang tenang. Tempat yang sempurna untuk bekerja, bertemu teman, atau sekadar menikmati waktu sendiri dengan secangkir teh.</p>
+<div class="p-6 bg-white rounded-2xl shadow-sm border border-outline-variant/30 space-y-stack-sm">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-bold text-on-surface">Artisan Tea HQ</p>
+<p class="text-on-surface-variant">Jl. Ketenangan No. 42, Kebayoran Baru, Jakarta Selatan</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<div>
+<p class="font-bold text-on-surface">Jam Operasional</p>
+<p class="text-on-surface-variant">Senin - Minggu: 09:00 - 21:00 WIB</p>
+</div>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 bg-primary-container text-on-primary px-8 py-4 rounded-xl font-label-sm shadow-lg hover:opacity-90 transition-all" href="https://maps.google.com" target="_blank">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">map</span>
+                        Buka di Google Maps
+                    </a>
+</div>
+<div class="h-[400px] rounded-3xl overflow-hidden shadow-2xl relative order-1 lg:order-2">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist illustrated map graphic of a modern urban neighborhood, featuring a highlighted location pin for Artisan Tea Co. The map style is stylized with a soft sage green and cream color palette, using thin, elegant lines. The aesthetic is modern and sophisticated, avoiding clutter to maintain a serene visual experience that aligns with a high-end wellness brand." data-location="Jakarta" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJNey27O9QRRs0R0x0XV6je4eJM2v4sYymPG0kfXcwEJIjvWmVQPEf0fnha99X5XkcoxqiOuJJ3jQ1PSFJaONLpYJ5bEzCxE3Opkn-aG6uMbgMssFJMk482ljnDYE3uoW5aXblpo7llYCQvuF52uixSgoBMSGI0_cxVGqkhAmZZHRHv9hqMYt0k8-fzLC0klEibsBwl19UFTq9n9n7Zm_vKDAF9oZjrbOFk7qL7FTLQgzHc08JzZoGPQCUHIYQtpeTdV56Is9WMOw"/>
+<div class="absolute inset-0 bg-primary/10 pointer-events-none"></div>
+</div>
+</div>
+</section>
+<!-- Pemesanan Section (Pesan Sekarang) -->
+<section class="py-section-gap px-margin-desktop bg-background" id="pesan">
+<div class="max-w-3xl mx-auto">
+<div class="text-center mb-stack-lg space-y-stack-sm">
+<h2 class="font-h2 text-h2 text-primary">Pesan Sekarang</h2>
+<p class="font-body-md text-on-surface-variant">Pesan menu favorit Anda melalui sistem WhatsApp terintegrasi kami.</p>
+</div>
+<form class="glass-card p-8 md:p-12 rounded-[2rem] shadow-xl border border-white/50 space-y-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- Variant Selection -->
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant px-1">Pilih Varian Teh</label>
+<div class="relative">
+<select class="w-full bg-white border border-outline-variant rounded-xl py-4 px-4 appearance-none focus:ring-2 focus:ring-primary focus:border-primary transition-all font-body-md">
+<option>Jasmine Tea - Rp 18.000</option>
+<option>Thai Tea - Rp 22.000</option>
+<option>Green Tea - Rp 20.000</option>
+<option>Lemon Tea - Rp 18.000</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-outline">expand_more</span>
+</div>
+</div>
+<!-- Quantity Selector -->
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant px-1">Jumlah Pesanan</label>
+<div class="flex items-center justify-between bg-white border border-outline-variant rounded-xl py-2 px-4 h-[60px]">
+<button class="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-stone-100 text-primary transition-colors" type="button">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<span class="font-bold text-lg font-body-md">1</span>
+<button class="w-10 h-10 rounded-lg flex items-center justify-center hover:bg-stone-100 text-primary transition-colors" type="button">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Pickup Selection -->
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant px-1">Metode Pengambilan</label>
+<div class="flex items-center gap-4 bg-primary/5 border-2 border-primary-container p-4 rounded-xl">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">takeout_dining</span>
+<div class="flex-1">
+<p class="font-bold text-primary">Ambil Sendiri (Pick Up Only)</p>
+<p class="text-xs text-on-surface-variant">Kami menyarankan pengambilan langsung untuk menjaga kesegaran rasa.</p>
+</div>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full bg-[#25D366] text-white py-5 rounded-2xl font-bold flex items-center justify-center gap-3 shadow-xl hover:shadow-[#25D366]/30 transition-all hover:scale-[1.01] active:scale-95" type="submit">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.89 9.884 0 2.225.569 3.946 1.694 5.892l-1.057 3.86 3.953-1.037zm11.366-5.435c-.314-.157-1.86-.918-2.148-1.023-.288-.105-.499-.157-.708.157-.21.314-.812 1.023-.996 1.232-.183.209-.367.235-.68.078-1.144-.572-2.13-1.079-3.041-2.657-.24-.415.24-.385.688-1.282.078-.157.039-.294-.02-.415-.059-.12-.499-1.203-.683-1.647-.18-.432-.363-.374-.499-.381l-.426-.008c-.158 0-.414.059-.63.294-.216.235-.826.811-.826 1.977s.847 2.289.965 2.447c.118.158 1.666 2.547 4.037 3.57.564.244 1.004.389 1.348.498.567.18 1.083.155 1.491.094.455-.068 1.402-.572 1.599-1.125.197-.553.197-1.028.138-1.125-.059-.098-.216-.158-.53-.314z"></path></svg>
+                        <a href="https://web.whatsapp.com/">Pesan via WhatsApp</a>
+                    </button>
+<p class="text-center text-xs text-on-surface-variant">Dengan menekan tombol, Anda akan diarahkan ke WhatsApp untuk konfirmasi pesanan.</p>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-stone-200 dark:border-stone-800 bg-[#FDFCF8] dark:bg-stone-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4">
+<span class="font-serif italic text-lg text-[#4A6741] dark:text-[#88A87D]">Artisan Tea Co.</span>
+<div class="flex gap-stack-lg">
+<a class="text-sm font-sans text-stone-500 hover:text-[#4A6741] transition-opacity" href="#">Tentang Kami</a>
+<a class="text-sm font-sans text-stone-500 hover:text-[#4A6741] transition-opacity" href="#">Kebijakan Privasi</a>
+<a class="text-sm font-sans text-stone-500 hover:text-[#4A6741] transition-opacity" href="#">Kontak</a>
+</div>
+<p class="text-sm font-sans text-stone-500 opacity-80">© 2024 Artisan Tea Co. Dibuat dengan penuh ketenangan.</p>
+</div>
+</footer>
+</body></html>
